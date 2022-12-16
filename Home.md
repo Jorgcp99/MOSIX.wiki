@@ -21,6 +21,8 @@
 `tar -xjvf MOSIX-4.3.4.tbz`
 
 `nano /etc/network/interfaces` _Añadir ip estática a la configuración_
+![](https://github.com/Jorgcp99/MOSIX/blob/master/img/Captura%20de%20pantalla%202022-12-16%20a%20las%2018.56.07.png)
+![](https://github.com/Jorgcp99/MOSIX/blob/master/img/Captura%20de%20pantalla%202022-12-16%20a%20las%2018.56.24.png)
 
-
-`/etc/init.d/networking restart` _Actualizar la ip_ 
+`/etc/init.d/networking restart` 
+`reboot` _Actualizar la ip_ 
