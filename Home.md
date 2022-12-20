@@ -1,5 +1,5 @@
 # MOSIX
-Sistema distribuido desarrollado por la Universidad de Hebrew en 1977. 
+Sistema distribuido desarrollado por la Universidad de Hebrew en 1997. 
 
 En 1999 fue rediseñado y adaptado para funcionar en clusters de Linux con plataformas x86. 
 
